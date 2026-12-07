@@ -1,0 +1,7 @@
+# If your Lovable project already has a supabase/config.toml, keep its first lines
+# (project_id and so on) and add only the block below.
+
+# Meta, the lead sheet and the reminder timer are not Supabase users, so they cannot
+# send a Supabase login token. The function checks Meta's signature and the bot secret itself.
+[functions.notch-bot]
+verify_jwt = false
